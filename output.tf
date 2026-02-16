@@ -1,7 +1,7 @@
-output "PublicInstace" {
+output "PublicInstance" {
   value = aws_instance.PublicInstance.*.id
 }
 
-output "privateInstance" {
+output "PrivateInstance" {
   value = aws_instance.PrivateInstance.*.id
 }
